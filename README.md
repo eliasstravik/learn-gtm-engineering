@@ -61,6 +61,7 @@ Resources are grouped by format and shown in tables.
 | [Claybooks](https://university.clay.com/claybooks) | Free | Intermediate | Official Clay templates and playbooks for practicing enrichment, research, outbound, and GTM workflows. |
 | [Clay Templates](https://www.clay.com/templates) | Free | Intermediate | Clay's public template library for prospecting, enrichment, personalization, and workflow patterns. |
 | [GTME HQ](https://www.gtmehq.com/) | Freemium | Intermediate | GTM Engineering hub with templates, examples, jobs, expert discovery, and news. |
+| [Leadsets Skills](https://github.com/leadsets/leadsets-skills) | Freemium | Beginner | Open-source skills for building prospect lists, enriching and verifying contacts, and researching accounts. Unlimited B2B Contact Data for AI Agents, Starting from $29/mo (paid plans; fair-use rate limits apply). |
 
 ## Communities And Forums
 
